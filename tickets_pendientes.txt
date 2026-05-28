@@ -1,0 +1,120 @@
+1
+01
+Error critico: Pantalla azul tras actualizacion de drivers.
+ximena.c@ticketcorp.com
+19
+Pendiente
+2
+05
+Falla de hardware: El equipo no enciende (posible fuente).
+gabriela.s@ticketcorp.com
+19
+Pendiente
+3
+03
+Gestion de accesos: Restablecer contraseña de dominio.
+patricia.f@ticketcorp.com
+19
+Pendiente
+4
+08
+Problema de red: Sin acceso a carpetas compartidas SMB.
+david.ruiz@ticketcorp.com
+19
+Pendiente
+5
+05
+Mantenimiento: Limpieza fisica preventiva de workstation.
+gabriela.s@ticketcorp.com
+19
+Pendiente
+6
+06
+Software: Error en firma electronica de documentos SAT.
+fernando.h@ticketcorp.com
+19
+Pendiente
+7
+12
+Perifericos: Mouse inalambrico no vincula con receptor.
+pedro.sanz@ticketcorp.com
+19
+Pendiente
+8
+08
+Hardware: Configuracion de doble monitor extendido.
+david.ruiz@ticketcorp.com
+19
+Pendiente
+9
+09
+Email: No llegan correos externos a la bandeja de entrada.
+laura.paz@ticketcorp.com
+19
+Pendiente
+10
+04
+Hardware: Teclado con teclas pegajosas por derrame.
+ricardo.l@ticketcorp.com
+19
+Pendiente
+11
+11
+Permisos: Instalacion de software especializado (AutoCAD).
+sofia.vargas@ticketcorp.com
+19
+Pendiente
+12
+01
+Conectividad: Error de autenticacion en la VPN corporativa.
+ximena.c@ticketcorp.com
+19
+Pendiente
+13
+13
+Hardware: Atasco de papel constante en bandeja 2.
+lucia.torres@ticketcorp.com
+19
+Pendiente
+14
+14
+Archivos: Recuperacion de backup de servidor local.
+roberto.m@ticketcorp.com
+19
+Pendiente
+15
+10
+Hardware: Bateria inflada en laptop corporativa.
+miguel.angel@ticketcorp.com
+19
+Pendiente
+16
+16
+Seguridad: Acceso denegado a consola de monitoreo.
+carlos.lopez@ticketcorp.com
+19
+Pendiente
+17
+17
+Software: Crash en aplicacion de videollamadas.
+maria.garcia@ticketcorp.com
+19
+Pendiente
+18
+07
+Audio: Microfono integrado no captura sonido.
+isabel.diaz@ticketcorp.com
+19
+Pendiente
+19
+02
+Error, mi computadora no enciende
+hugo.ortiz@ticketcorp.com
+14
+Pendiente
+20
+03
+La cafetera no sirve
+patricia.f@ticketcorp.com
+5
+Pendiente
